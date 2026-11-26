@@ -1,0 +1,63 @@
+26-11-2026 - Pipeline - INFO - >>>>>> ETAPA 1 - EXTRACT
+26-11-2026 - Pipeline - INFO - Iniciando leitura do arquivo CSV: https://storage.googleapis.com/download.tensorflow.org/data/creditcard.csv
+26-11-2026 - Pipeline - INFO - Arquivo carregado com sucesso!
+26-11-2026 - Pipeline - INFO - >>>>>> ETAPA 2 - TRANSFORM
+26-11-2026 - Pipeline - INFO - Removendo registros duplicados...
+26-11-2026 - Pipeline - INFO - Removendo registros nulos...
+26-11-2026 - Pipeline - INFO - Verificar distribuição das classes:
+26-11-2026 - Pipeline - INFO - Class
+0    0.998333
+1    0.001667
+Name: proportion, dtype: float64
+26-11-2026 - Pipeline - INFO - Criando variável amount_log...
+26-11-2026 - Pipeline - INFO - Normalizando coluna Amount...
+26-11-2026 - Pipeline - INFO - Dividindo dados em treino e teste...
+26-11-2026 - Pipeline - INFO - Treinando modelo Logistic Regression...
+26-11-2026 - Pipeline - INFO - Avaliando modelo...
+26-11-2026 - Pipeline - INFO -               precision    recall  f1-score   support
+
+           0       1.00      1.00      1.00     84976
+           1       0.86      0.59      0.70       142
+
+    accuracy                           1.00     85118
+   macro avg       0.93      0.80      0.85     85118
+weighted avg       1.00      1.00      1.00     85118
+
+26-11-2026 - Pipeline - INFO - AUC: 0.9504
+26-11-2026 - Pipeline - INFO - Gerando relatório de classificação...
+26-11-2026 - Pipeline - INFO -               precision    recall  f1-score   support
+
+           0       1.00      1.00      1.00     84976
+           1       0.78      0.78      0.78       142
+
+    accuracy                           1.00     85118
+   macro avg       0.89      0.89      0.89     85118
+weighted avg       1.00      1.00      1.00     85118
+
+26-11-2026 - Pipeline - INFO - Gerando relatório de classificação por pipeline...
+26-11-2026 - Pipeline - INFO -               precision    recall  f1-score   support
+
+           0       1.00      1.00      1.00     84976
+           1       0.82      0.63      0.71       142
+
+    accuracy                           1.00     85118
+   macro avg       0.91      0.81      0.85     85118
+weighted avg       1.00      1.00      1.00     85118
+
+26-11-2026 - Pipeline - INFO - Gerando relatório de classificação por XGBoost...
+26-11-2026 - Pipeline - INFO -               precision    recall  f1-score   support
+
+           0       1.00      1.00      1.00     84976
+           1       0.92      0.76      0.83       142
+
+    accuracy                           1.00     85118
+   macro avg       0.96      0.88      0.92     85118
+weighted avg       1.00      1.00      1.00     85118
+
+26-11-2026 - Pipeline - INFO - Gerando gráfico em barra da importãncia das variáveis...
+26-11-2026 - Pipeline - INFO - Gerando gráfico de explicabilidade usando SHAP...
+26-11-2026 - Pipeline - INFO - Gerando melhor modelo...
+26-11-2026 - Pipeline - INFO - {'max_depth': 5, 'n_estimators': 50}
+26-11-2026 - Pipeline - INFO - Transformação concluída!
+26-11-2026 - Pipeline - INFO - >>>>>> ETAPA 3 - LOAD
+26-11-2026 - Pipeline - INFO - Arquivo salvo com sucesso!
